@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GTA V Mobile - Download Now (5GB)</title>
+<style>
+  body {
+    margin: 0; font-family: Arial, sans-serif; background: url('https://i.imgur.com/jlfn9mY.jpeg') no-repeat center center/cover;
+    color: white; display: flex; justify-content: center; align-items: center; min-height: 100vh;
+  }
+  .container {
+    background: rgba(0,0,0,0.7); padding: 30px; border-radius: 15px; width: 350px; text-align: center;
+  }
+  img.logo {
+    max-width: 200px; margin-bottom: 20px;
+  }
+  .desc {
+    font-size: 16px; margin-bottom: 20px;
+  }
+  .downloads {
+    margin: 15px 0; font-size: 14px;
+  }
+  .stars {
+    color: gold; font-size: 18px; margin-left: 5px;
+  }
+  button.download-btn {
+    background: #28a745; border: none; padding: 15px 40px; border-radius: 10px; font-size: 18px;
+    color: white; cursor: pointer; font-weight: bold;
+  }
+  input[type="email"] {
+    width: 100%; padding: 12px; margin: 20px 0 10px 0; border-radius: 7px; border: none; font-size: 16px;
+  }
+  .email-text {
+    font-size: 14px; margin-bottom: 5px;
+  }
+  .comments {
+    background: rgba(255,255,255,0.1); border-radius: 10px; padding: 15px; text-align: left; max-height: 150px; overflow-y: auto;
+    font-size: 14px;
+  }
+  .comment {
+    margin-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 6px;
+  }
+  .popup-bg {
+    display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.8);
+    justify-content: center; align-items: center; z-index: 1000;
+  }
+  .popup {
+    background: #222; padding: 25px; border-radius: 12px; max-width: 320px; width: 90%; text-align: center;
+  }
+  .popup button {
+    margin: 10px 10px 0 10px; padding: 12px 20px; border: none; border-radius: 10px; font-size: 16px; cursor: pointer;
+  }
+  .btn-task {
+    background-color: #28a745; color: white;
+  }
+  .btn-cancel {
+    background-color: #dc3545; color: white;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Theft_Auto_V_logo.svg/640px-Grand_Theft_Auto_V_logo.svg.png" alt="GTA V Logo" />
+  <div class="desc">Finally GTA V on mobile! Only 5GB size.</div>
+  <button class="download-btn" id="downloadBtn">Download Now</button>
+  <div class="downloads">44,683 Downloads <span class="stars">★★★★★</span></div>
+
+  <div class="email-text">Stay updated and get exclusive GTA V Mobile tips – sign up now!</div>
+  <input type="email" id="emailInput" placeholder="Enter your email" />
+
+  <div class="comments">
+    <div class="comment">Finally the game is available on mobile, thank you!</div>
+    <div class="comment">I didn’t believe it, but it works perfectly!</div>
+    <div class="comment">Graphics are amazing for mobile!</div>
+    <div class="comment">Worth the wait! GTA V on phone is real!</div>
+    <div class="comment">This is a dream come true for mobile gamers!</div>
+  </div>
+</div>
+
+<div class="popup-bg" id="popup">
+  <div class="popup">
+    <p>You must complete one offer or task to get the game.</p>
+    <button class="btn-task" id="btnTask">Complete Task & Get the Game</button>
+    <button class="btn-cancel" id="btnCancel">Cancel</button>
+  </div>
+</div>
+
+<script>
+  const downloadBtn = document.getElementById('downloadBtn');
+  const popup = document.getElementById('popup');
+  const btnTask = document.getElementById('btnTask');
+  const btnCancel = document.getElementById('btnCancel');
+  const emailInput = document.getElementById('emailInput');
+
+  downloadBtn.onclick = () => {
+    popup.style.display = 'flex';
+  };
+
+  btnTask.onclick = () => {
+    const link = 'https://private-mirror.com/da8ae10';
+    window.open(link, '_blank');
+    popup.style.display = 'none';
+  };
+
+  btnCancel.onclick = () => {
+    window.location.href = 'https://www.tiktok.com/@vernox_6';
+  };
+
+  // Optional: store email in localStorage and simple validation
+  emailInput.addEventListener('change', () => {
+    const email = emailInput.value.trim();
+    if (email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      localStorage.setItem('gta_email', email);
+      alert('Thanks for subscribing!');
+    }
+  });
+</script>
+
+</body>
+</html>
